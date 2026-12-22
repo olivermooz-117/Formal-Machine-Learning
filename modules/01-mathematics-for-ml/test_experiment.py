@@ -1,5 +1,12 @@
+from pathlib import Path
+from runpy import run_path
+
 import numpy as np
-from experiment import gradient_descent, least_squares, make_data
+
+mod = run_path(str(Path(__file__).with_name("experiment.py")))
+gradient_descent = mod["gradient_descent"]
+least_squares = mod["least_squares"]
+make_data = mod["make_data"]
 
 
 def test_gradient_descent_matches_least_squares():

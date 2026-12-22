@@ -1,6 +1,13 @@
+from pathlib import Path
+from runpy import run_path
+
 import numpy as np
 import pytest
-from assignment import numerical_gradient, posterior, project
+
+mod = run_path(str(Path(__file__).with_name("assignment.py")))
+numerical_gradient = mod["numerical_gradient"]
+posterior = mod["posterior"]
+project = mod["project"]
 
 
 def test_project():
