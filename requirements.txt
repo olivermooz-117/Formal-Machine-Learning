@@ -1,6 +1,6 @@
 numpy>=1.26
 pytest>=8
 pandas>=2.2
-scikit-learn>=1.5
+scikit-learn>=1.10
 xgboost-cpu>=2.1
 torch>=2.9
