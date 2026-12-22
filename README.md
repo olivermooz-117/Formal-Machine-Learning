@@ -16,7 +16,7 @@ and reproducible experiments in Python.
 | 07 | [Ensemble learning](modules/07-ensemble-learning) | Not started |
 | 08 | [Neural networks](modules/08-neural-networks) | Not started |
 | 09 | [Model optimization](modules/09-model-optimization) | Not started |
-| 10 | ML deployment | Planned |
+| 10 | [ML deployment](modules/10-ml-deployment) | Not started |
 
 ## Module layout
 
