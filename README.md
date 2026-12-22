@@ -11,7 +11,7 @@ and reproducible experiments in Python.
 | 02 | [Data preprocessing](modules/02-data-preprocessing) | In progress |
 | 03 | [Supervised learning](modules/03-supervised-learning) | In progress |
 | 04 | [Unsupervised learning](modules/04-unsupervised-learning) | Not started |
-| 05 | Model evaluation | Planned |
+| 05 | [Model evaluation](modules/05-model-evaluation) | Not started |
 | 06 | Feature engineering | Planned |
 | 07 | Ensemble learning | Planned |
 | 08 | Neural networks | Planned |
