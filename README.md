@@ -14,7 +14,7 @@ and reproducible experiments in Python.
 | 05 | [Model evaluation](modules/05-model-evaluation) | Not started |
 | 06 | [Feature engineering](modules/06-feature-engineering) | Not started |
 | 07 | [Ensemble learning](modules/07-ensemble-learning) | Not started |
-| 08 | Neural networks | Planned |
+| 08 | [Neural networks](modules/08-neural-networks) | Not started |
 | 09 | Model optimization | Planned |
 | 10 | ML deployment | Planned |
 
