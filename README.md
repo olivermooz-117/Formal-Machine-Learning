@@ -1,0 +1,35 @@
+# Machine Learning Engineering Coursework
+
+A structured ML curriculum: theory, mathematics, implementation, evaluation
+and reproducible experiments in Python.
+
+## Syllabus
+
+| # | Module | Status |
+|---|--------|--------|
+| 01 | [Mathematics for ML](modules/01-mathematics-for-ml) | In progress |
+| 02 | Data preprocessing | Planned |
+| 03 | Supervised learning | Planned |
+| 04 | Unsupervised learning | Planned |
+| 05 | Model evaluation | Planned |
+| 06 | Feature engineering | Planned |
+| 07 | Ensemble learning | Planned |
+| 08 | Neural networks | Planned |
+| 09 | Model optimization | Planned |
+| 10 | ML deployment | Planned |
+
+## Module layout
+
+- `README.md`: lecture notes and learning outcomes
+- `experiment.py`: reproducible, seeded experiment
+- `assignment.py`: exercises, graded by `test_assignment.py`
+- `assessment.md`: written questions
+
+## Setup
+
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    pytest
+
+Assignment tests fail until the exercises are solved.
