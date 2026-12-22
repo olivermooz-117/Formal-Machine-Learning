@@ -9,7 +9,7 @@ and reproducible experiments in Python.
 |---|--------|--------|
 | 01 | [Mathematics for ML](modules/01-mathematics-for-ml) | In progress |
 | 02 | [Data preprocessing](modules/02-data-preprocessing) | In progress |
-| 03 | Supervised learning | Planned |
+| 03 | [Supervised learning](modules/03-supervised-learning) | In progress |
 | 04 | Unsupervised learning | Planned |
 | 05 | Model evaluation | Planned |
 | 06 | Feature engineering | Planned |
